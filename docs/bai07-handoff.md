@@ -19,4 +19,4 @@ Trong `starter-booking-app`, đọc `AGENTS.md` và ba màn hiện có. Thêm m�
 | Chỉ xem | Chờ kiểm trên web | Màn mới không có nút sửa/hủy |
 | Ba màn cũ | Chờ kiểm trên web | Bấm lần lượt Phòng họp, Đặt phòng, Lịch của tôi |
 
-Ghi kết quả thao tác thực tế vào cột cuối sau khi chạy trình duyệt; trạng thái chưa kiểm không được tính là đạt.
+`GET /api/rooms` trả ba phòng Sen, Trúc, Mai; `GET /api/bookings` trả ba lịch chưa hủy theo ngày và giờ; `npm run build` đạt. Chrome và Edge cục bộ crash tiến trình đồ họa trước khi tải trang. Ghi kết quả thao tác thực tế vào cột cuối khi có trình duyệt hoạt động; trạng thái chưa kiểm không được tính là đạt.
