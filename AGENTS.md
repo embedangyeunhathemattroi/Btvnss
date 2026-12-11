@@ -1,0 +1,11 @@
+# Quy ước cho starter-booking-app
+- Màn mới phải có nút điều hướng trong `src/main.jsx` và tiêu đề tương ứng.
+- Dữ liệu phòng hiển thị phải lấy từ `GET /api/rooms`.
+- Dữ liệu lịch hiển thị phải lấy từ `GET /api/bookings`.
+- Màn Lịch theo phòng chỉ hiển thị lịch của phòng đang chọn.
+- Màn Lịch theo phòng chỉ hiển thị lịch chưa hủy.
+- Lịch phải xếp theo ngày tăng dần, rồi giờ bắt đầu tăng dần.
+- Phòng không có lịch phải hiện lời nhắn rõ ràng.
+- Ngày và giờ phải hiển thị cùng kiểu với màn Lịch của tôi.
+- Màn Lịch theo phòng chỉ cho xem, không có nút sửa hoặc hủy.
+- Kiểm tra ba màn cũ sau khi thêm màn mới.
