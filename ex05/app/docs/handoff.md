@@ -10,12 +10,15 @@ Phần không dựng: 6 phòng giả, ảnh phòng từ mockup, số lịch hôm
 
 | STT | Điều cần kiểm | Đang thấy trước sửa | Phải là | Bằng chứng |
 |---|---|---|---|---|
-| 1 | Tên phòng đầu | Phòng Họp Sao Mai | Phòng Sen | `src/Rooms.jsx` cũ và `GET /api/rooms` |
-| 2 | Phòng thứ hai | Phòng Hội Thảo Titan | Phòng Trúc | `src/Rooms.jsx` cũ và `GET /api/rooms` |
-| 3 | Phòng thứ ba | Phòng Sáng Tạo | Phòng Mai | `src/Rooms.jsx` cũ và `GET /api/rooms` |
-| 4 | Số phòng | 6 phòng giả | 3 phòng từ API | `server/db.js`, `GET /api/rooms` |
-| 5 | Nút đặt phòng thứ tư | ID 4 của Phòng Điều Hành, không có trong API | Không có nút cho phòng không tồn tại | `src/Rooms.jsx` cũ, API chỉ có ID 1–3 |
-| 6 | Số lịch hôm nay | 3, 5, 0... gắn cứng | Không hiển thị vì API phòng không cung cấp | `src/Rooms.jsx` cũ, dữ liệu API |
-| 7 | Người dùng trên đầu trang | Nguyễn Minh Anh giả | Không hiển thị dữ liệu giả | `src/main.jsx` cũ |
+| 1 | Tên phòng đầu | Phòng Họp Sao Mai | Phòng Sen | [Mockup](../evidence/before-mockup.png), [GET /api/rooms](../evidence/api-rooms.json), [web sau sửa](../evidence/after-rooms.png) |
+| 2 | Phòng thứ hai | Phòng Hội Thảo Titan | Phòng Trúc | Cùng ảnh trước/sau và API ở dòng 1 |
+| 3 | Phòng thứ ba | Phòng Sáng Tạo | Phòng Mai | Cùng ảnh trước/sau và API ở dòng 1 |
+| 4 | Số phòng | 6 phòng giả | 3 phòng từ API | Ảnh trước có 6 phòng; ảnh sau và API có 3 phòng |
+| 5 | Nút đặt Phòng Điều Hành | ID 4 không có trong API | Không có nút cho phòng không tồn tại | Ảnh sau chỉ có 3 nút cho ID 1–3 |
+| 6 | Số lịch hôm nay | 3, 5, 0... gắn cứng | Không hiển thị vì API phòng không cung cấp | Ảnh sau và JSON API |
+| 7 | Người dùng trên đầu trang | Nguyễn Minh Anh giả | Không hiển thị dữ liệu giả | Ảnh trước/sau |
+| 8 | Chọn phòng khi bấm đặt | Phòng mẫu có thể dẫn ID sai | Form chọn đúng phòng đã bấm | [Form Sen](../evidence/after-book-room-1.png), [Trúc](../evidence/after-book-room-2.png), [Mai](../evidence/after-book-room-3.png); [kết quả đặt Sen](../evidence/after-submit-room-1.png), [Trúc](../evidence/after-submit-room-2.png), [Mai](../evidence/after-submit-room-3.png) |
 
-Ảnh mockup gốc: [phong-hop-v2.png](design/phong-hop-v2.png). Đã chạy API: `GET /api/rooms` trả ID 1–3 tương ứng Sen, Trúc, Mai; `npm run build` đạt. Chrome và Edge cục bộ đều crash tiến trình đồ họa, nên chưa bấm được từng nút, chưa có ảnh web sau sửa. Cần mở web ở môi trường có trình duyệt hoạt động để hoàn tất phần kiểm thử giao diện.
+## Giải thích của em
+
+Lỗi bắt đầu từ lời giao `theo docs/design` nhưng không nói phần nào chỉ để tham khảo. Agent đã biến tên phòng, ảnh, số lịch và người dùng mẫu thành dữ liệu sản phẩm. API là nguồn xác định phòng có thật, nên màn danh sách phải render từ API; nút đặt truyền ID của chính phòng đó. Em đã mở web, bấm lần lượt Sen, Trúc, Mai và đặt thành công cả ba. Ảnh form được chụp cả trước và sau khi gửi; lịch kiểm thử được xóa sau khi chụp. Ảnh trước là mockup gây nhầm lẫn, không phải ảnh chạy web cũ. `npm run build` đạt.

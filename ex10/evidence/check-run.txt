@@ -1,0 +1,7 @@
+Chạy ngày 2026-12-11 bằng `node tools/check-ui.mjs b7` khi web starter-booking-app đang chạy.
+
+Kết quả trên màn Lịch của tôi:
+  Gõ HỌP NHÓM => còn lịch Họp nhóm tuần (không phân biệt hoa/thường).
+  Gõ không có lịch xyz => hiện Không tìm thấy lịch phù hợp.
+
+Ảnh trước khi tìm và hai ảnh sau khi nhập nằm trong cùng thư mục evidence.

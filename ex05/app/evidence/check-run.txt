@@ -1,0 +1,11 @@
+Chạy ngày 2026-12-11, từ thư mục homework-session-05-bank:
+  cd ex05/app; npm.cmd run server; npm.cmd run dev
+  cd ../..; node tools/check-ui.mjs b5
+
+Kết quả:
+  room names [ 'Phòng Sen', 'Phòng Trúc', 'Phòng Mai' ]
+  book 1 Đã đặt phòng
+  book 2 Đã đặt phòng
+  book 3 Đã đặt phòng
+
+Đã chụp form trước và sau khi gửi cho từng phòng. Script xóa các lịch kiểm thử sau khi chụp.

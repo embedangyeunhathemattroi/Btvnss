@@ -1,0 +1,12 @@
+Chạy ngày 2026-12-11, từ thư mục homework-session-05-bank:
+  cd starter-booking-app; npm.cmd run server; npm.cmd run dev
+  cd ..; node tools/check-ui.mjs b7
+
+Kết quả:
+  Phòng Sen: Kiểm thử giờ sớm, Họp nhóm tuần, Kiểm thử ngày sau; 0 nút hành động.
+  Phòng Trúc: Phỏng vấn; 0 nút hành động.
+  Phòng Mai: Demo cho khách; 0 nút hành động.
+  Phòng kiểm thử trống: 0 lịch; hiện lời nhắn; 0 nút hành động.
+  Lịch đã hủy LỊCH ĐÃ HỦY - KHÔNG HIỆN không xuất hiện.
+
+Dữ liệu phòng trống, lịch để kiểm thứ tự và lịch đã hủy chỉ được tạo tạm; script xóa sau khi chụp.

@@ -15,7 +15,7 @@
 
 Chọn **ba hội thoại riêng**. Việc 1 được thực hiện và commit riêng. Dùng lời giao sau cho hai hội thoại tiếp theo, trên cùng dự án `starter-booking-app` sau khi đã lấy commit việc 1.
 
-Commit việc 1: `ae72aca` trong Git repo tại `starter-booking-app`. Build đạt; kiểm tra ô tìm trên web còn chờ vì trình duyệt cục bộ crash trước khi tải trang.
+Commit việc 1: `ae72aca` trong lịch sử Git, sau đó toàn bộ bài được đưa vào cùng repo ở commit `9de3362`. Build đạt. Đã mở web và kiểm [trước khi nhập](../evidence/before-my-bookings.png), [tìm chữ hoa](../evidence/search-uppercase.png), [không có kết quả](../evidence/search-empty.png).
 
 ## Lời giao việc 1 (đã thực hiện)
 
@@ -28,3 +28,7 @@ Trong `starter-booking-app`, chỉ thêm bộ chọn ngày cho màn Phòng họp
 ## Lời giao việc 3 (còn lại)
 
 Trong `starter-booking-app`, chỉ đổi tiêu đề màn Đặt phòng thành `Đặt phòng mới`. Mở màn bằng thanh điều hướng và từ nút trên thẻ phòng để kiểm tra, rồi commit riêng. Không sửa tìm kiếm hay đếm lịch.
+
+## Giải thích của em
+
+Em chọn ba hội thoại riêng vì mỗi việc có vùng code và phép kiểm độc lập; nếu bỏ việc đếm lịch thì tìm kiếm và đổi tiêu đề vẫn có thể giữ nguyên. Cách này phải nhắc lại bối cảnh ở mỗi lời giao, nhưng giảm nguy cơ câu `Làm tiếp đi` kéo nhầm cả ba việc. Yêu cầu của chị Linh được gắn vào đúng việc: lời nhắn không tìm thấy thuộc tìm kiếm; bỏ lịch hủy và ngày mặc định thuộc đếm lịch. Em đã kiểm trên web việc 1 và giữ hai việc còn lại ở dạng lời giao, chưa nhận là đã làm.

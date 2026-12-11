@@ -2,3 +2,4 @@
 **/dist/
 **/.npm-cache/
 **/server/data.db
+**/.browser-check-*/
